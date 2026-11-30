@@ -11,7 +11,7 @@ The platform allows customers to discover restaurants, explore food menus, place
 | Mobile Application | Flutter & Dart |
 | Web Application | React & JavaScript |
 | Backend | Node.js & Express.js |
-| Database | PostgreSQL |
+| Database | MongoDb |
 | API Architecture | REST API |
 | Authentication | JWT |
 | Version Control | Git & GitHub |
@@ -27,7 +27,7 @@ FoodDelivery/
 │
 ├── backend/            # Node.js & Express REST API
 │
-├── database/           # PostgreSQL scripts and migrations
+├── database/           # MongoDb scripts and migrations
 │
 ├── .gitignore
 └── README.md
@@ -79,7 +79,7 @@ Flutter Mobile App ──┐
                      │             │
 React Web App ───────┘             │
                                    ▼
-                              PostgreSQL
+                              MongoDb
 ```
 
 ## 🛠️ Prerequisites
@@ -89,7 +89,7 @@ Install the following tools before development:
 - Flutter SDK
 - Dart SDK
 - Node.js and npm
-- PostgreSQL
+- MongoDb
 - Git
 - Visual Studio Code
 
@@ -128,7 +128,7 @@ npm run dev
 
 ### 5. Database
 
-Create a PostgreSQL database:
+Create a MongoDb database:
 
 ```sql
 CREATE DATABASE food_delivery_db;
@@ -138,7 +138,7 @@ Configure the database connection in the backend environment variables.
 
 ## 🗄️ Database
 
-PostgreSQL will be used to manage the application's relational data.
+MongoDb will be used to manage the application's relational data.
 
 Planned database entities:
 
@@ -181,7 +181,7 @@ The initial project structure and technology stack are being established. Featur
 
 ## 👨‍💻 Built With
 
-Flutter · React · JavaScript · Node.js · Express.js · PostgreSQL
+Flutter · React · JavaScript · Node.js · Express.js · MongoDb
 
 ---
 
